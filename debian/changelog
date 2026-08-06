@@ -1,0 +1,946 @@
+ros-humble-tiago-dual-controller-configuration (3.1.2-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 23 Apr 2026 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (3.1.1-1jammy) jammy; urgency=high
+
+  * Fixing open loop param
+  * Contributors: vivianamorlando
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 13 Apr 2026 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (3.1.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 10 Apr 2026 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (3.0.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 05 Mar 2026 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.19.1-1jammy) jammy; urgency=high
+
+  * Add "Hardware Components Activity" module dependency
+  * Contributors: Noel Jimenez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 08 Jan 2026 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.19.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 05 Dec 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.18.0-1jammy) jammy; urgency=high
+
+  * Merge branch 'tpe/add_open_loop' into 'humble-devel'
+    Add back openloop to controllers
+    See merge request robots/tiago_dual_robot!160
+  * Add back openloop to controllers
+  * Contributors: thomas.peyrucain, thomaspeyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 29 Oct 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.17.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 24 Oct 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.16.0-1jammy) jammy; urgency=high
+
+  * Force to current conversion is now handled at actuator level
+    Set most motor constants and reducers to 1.0 so the effort to
+    current conversion can be handled at actuator level
+  * Contributors: Jordan Palacios
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 20 Oct 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.15.3-1jammy) jammy; urgency=high
+
+  * Fix link 2 gravity compensation
+  * Remove joint 5 in the gravity compensation due to motor issue
+  * Contributors: thomas.peyrucain, thomaspeyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 01 Oct 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.15.2-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 16 Jul 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.15.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 09 Jul 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.15.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 09 Jul 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.14.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 18 Jun 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.13.6-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 05 Jun 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.13.5-1jammy) jammy; urgency=high
+
+  * Merge branch 'tpe/fix_typo' into 'humble-devel'
+    Fix typo
+    See merge request robots/tiago_dual_robot!148
+  * Fix typo
+  * Contributors: thomaspeyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 23 May 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.13.4-1jammy) jammy; urgency=high
+
+  * Merge branch 'omm/gravity_fix' into 'humble-devel'
+    Restoring side aware torque constant
+    See merge request robots/tiago_dual_robot!147
+  * Restoring side aware torque constant
+  * Contributors: oscarmartinez, thomaspeyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 22 May 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.13.3-1jammy) jammy; urgency=high
+
+  * Remove unused ros2_control imu
+  * Contributors: Noel Jimenez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 13 May 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.13.2-1jammy) jammy; urgency=high
+
+  * Adding missing motor model arg
+  * Contributors: oscarmartinez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 05 May 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.13.1-1jammy) jammy; urgency=high
+
+  * Move faulty condition
+  * Contributors: David ter Kuile
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 15 Apr 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.13.0-1jammy) jammy; urgency=high
+
+  * Standarized gravity comp launcher
+  * Added command interface param needed for new version of gravity comp
+  * Contributors: oscarmartinez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 09 Apr 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.12.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 28 Mar 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.12.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 25 Mar 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.11.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 24 Feb 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.10.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 22 Jan 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.9.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 20 Jan 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.8.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 10 Jan 2025 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.8.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 21 Nov 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.7.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 21 Nov 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.6.1-1jammy) jammy; urgency=high
+
+  * Merge branch 'ipe/fix/gravity' into 'humble-devel'
+    reflect sign gravity compensation arm left
+    See merge request robots/tiago_dual_robot!132
+  * reflect sign gravity compensation arm left
+  * Contributors: ileniaperrella, thomaspeyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 12 Nov 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.6.0-1jammy) jammy; urgency=high
+
+  * Set update_rate for joint_state_broadcaster
+  * Fix missing condition in gripper controller
+  * Contributors: David ter Kuile, Noel Jimenez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 06 Nov 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.5.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 21 Oct 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.4.0-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 19 Sep 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.3.0-1jammy) jammy; urgency=high
+
+  * Refactor mobile_base_controller launch file
+  * Don't load gravity compensation in public sim
+  * Contributors: David ter Kuile
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 29 Aug 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.2.0-1jammy) jammy; urgency=high
+
+  * Add check if both arms has the same model type
+  * Fix flake8
+  * Add motors type and gripper for gravity compensation
+  * load as default and inactive the gravity compensation
+  * define yaml file for gravity compensation controller
+  * Contributors: ileniaperrella, thomas.peyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 26 Aug 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.1.0-1jammy) jammy; urgency=high
+
+  * Use controller_type from the controllers config
+  * Remove unnecessary config file
+  * Contributors: Aina, Noel Jimenez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 07 Aug 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.17-1jammy) jammy; urgency=high
+
+  * enable odom tf for pmb2 for public sim
+  * Contributors: David ter Kuile
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 05 Aug 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.16-1jammy) jammy; urgency=high
+
+  * Linking head controller to tiago_controller_configuration
+  * Fixing head controller
+  * Contributors: vivianamorlando
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 31 Jul 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.15-1jammy) jammy; urgency=high
+
+  * Add warning for pal_module_cmake not found
+  * Contributors: Noel Jimenez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 09 Jul 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.14-1jammy) jammy; urgency=high
+
+  * change module name into 20_*
+  * change the bases config file for their packages config files
+  * Contributors: Aina
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 08 Jul 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.13-1jammy) jammy; urgency=high
+
+  * Merge branch 'dtk/move-robot-args' into 'humble-devel'
+    Change import for launch args
+    See merge request robots/tiago_dual_robot!111
+  * Change import for launch args
+  * Contributors: David ter Kuile, davidterkuile
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 26 Jun 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.12-1jammy) jammy; urgency=high
+
+  * Merge branch 'dtk/fix/urdf' into 'humble-devel'
+    Dtk/fix/urdf
+    See merge request robots/tiago_dual_robot!109
+  * Load correct joint state params
+  * Add imu gazebo and imo sensor broadcaster
+  * Merge branch 'fix/remove_extra_joints' into 'humble-devel'
+    Remove casters and suspension from joint_state_broadcaster
+    See merge request robots/tiago_dual_robot!110
+  * Remove casters and suspension from joint_state_broadcaster
+  * Contributors: David ter Kuile, Jordan Palacios, Noel Jimenez, davidterkuile
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 25 Jun 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.11-1jammy) jammy; urgency=high
+
+  * Merge branch 'fix/end_effector_controller' into 'humble-devel'
+    fix end_effector_controller whne no-ft-sensor
+    See merge request robots/tiago_dual_robot!105
+  * fix end_effector_controller whne no-ft-sensor
+  * Contributors: Aina, davidterkuile
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 10 Jun 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.10-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 16 May 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.9-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 09 May 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.8-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 09 May 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.7-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 09 May 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.6-1jammy) jammy; urgency=high
+
+  * Merge branch 'omm/fix/deps_and_joy' into 'humble-devel'
+    New joy config and missing deps added
+    See merge request robots/tiago_dual_robot!99
+  * Adding base_type to modules
+  * Contributors: davidterkuile, oscarmartinez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 08 May 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.5-1jammy) jammy; urgency=high
+
+  * Merge branch 'omm/fix/complete_standarization' into 'humble-devel'
+    Final standarization
+    See merge request robots/tiago_dual_robot!98
+  * Finished controllers std
+  * Name and deps issue
+  * Configs updated
+  * Launch files standarization
+  * Contributors: Oscar, davidterkuile, oscarmartinez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 07 May 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.4-1jammy) jammy; urgency=high
+
+  * Add ros2controlcli dependency
+  * Contributors: Noel Jimenez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 10 Apr 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.3-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 06 Mar 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.2-1jammy) jammy; urgency=high
+
+  * add the posibility of using robotiq end effector with its controller
+  * deleting unnecessary config files
+  * Remove unused param controller type
+  * Contributors: Aina Irisarri, David ter Kuile
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 28 Feb 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.1-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 18 Jan 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (2.0.0-1jammy) jammy; urgency=high
+
+  * Merge branch 'ros2-tiago-gazebo' into 'humble-devel'
+    Ros2 tiago gazebo
+    See merge request robots/tiago_dual_robot!81
+  * Add maintainer
+  * Update authors
+  * Remove unused param mobile_base_controller
+  * Updat end-effector-controller
+  * CMake version to 3.8
+  * Bump module number for omni base
+  * update to  new robot argument method
+  * Fix tests and remove unused files
+  * Update launch file layout and use new scoped_launch_file function
+  * Merge branch 'fix/module' into 'ros2-tiago-gazebo'
+    Set 'finishes: True' for default_controllers module
+    See merge request robots/tiago_dual_robot!82
+  * Set 'finishes: True' for default_controllers module
+  * Add modules for module manager
+  * Add website tag
+  * Add motions files(still old param style) and controller yaml
+  * Add general motions and removed schunk-wsg from the regen_em scripts
+  * Add default controllers
+  * Cmakelists.txt and package.xml only
+  * Merge branch 'change_license_to_apache' into 'erbium-devel'
+    change public license to Apache License 2.0
+    See merge request robots/tiago_dual_robot!77
+  * change public license to Apache License 2.0
+  * Contributors: David ter Kuile, Jordan Palacios, Noel Jimenez, Sai Kishor Kothakota, davidterkuile
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 18 Jan 2024 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.9-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 18 Apr 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.8-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 13 Mar 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.7-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 23 Jan 2023 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.6-1jammy) jammy; urgency=high
+
+  * Merge branch 'fix/enable-odom-tf' into 'erbium-devel'
+    fix enable_odom_tf
+    See merge request robots/tiago_dual_robot!63
+  * Update mobile_base_controller.yaml
+  * Contributors: josegarcia
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 16 Nov 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.5-1jammy) jammy; urgency=high
+
+  * Merge branch 'feat/robust-odometry-integration' into 'erbium-devel'
+    disabled odom tf publication
+    See merge request robots/tiago_dual_robot!61
+  * disabled odom tf publication
+  * Contributors: josegarcia
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 24 Oct 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.4-1jammy) jammy; urgency=high
+
+  * Merge branch 'fix_torso_collision' into 'erbium-devel'
+    Fix collision boxes for the torso
+    See merge request robots/tiago_dual_robot!59
+  * Reorder param order for making it easier to spot
+  * Remove extra joints because were changed to fixed
+  * Contributors: saikishor, thomaspeyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 10 Aug 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.3-1jammy) jammy; urgency=high
+
+  * Merge branch 'omnibase_wbc' into 'erbium-devel'
+    propagate base_type to wbc
+    See merge request robots/tiago_dual_robot!58
+  * propagate base_type to wbc
+  * Contributors: Sai Kishor Kothakota, davidfernandez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 26 Jul 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.2-1jammy) jammy; urgency=high
+
+  * Merge branch 'add_omni_tiago_dual' into 'erbium-devel'
+    Add special motions for Tiago dual omni to not collide with the base
+    See merge request robots/tiago_dual_robot!55
+  * Add base_type to the missing launch files
+  * Contributors: saikishor, thomaspeyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 21 Jul 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.1-1jammy) jammy; urgency=high
+
+  * Merge branch 'fix_passed_params' into 'erbium-devel'
+    Added ft_sensor params
+    See merge request robots/tiago_dual_robot!57
+  * Added ft_sensor params
+  * Contributors: Narcis Miguel, saikishor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 14 Jul 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.4.0-1jammy) jammy; urgency=high
+
+  * Merge branch 'no-end-effector-bugfix' into 'erbium-devel'
+    No end effector bugfix
+    See merge request robots/tiago_dual_robot!54
+  * bools to true
+  * update for tiago missing one of the arms
+  * minor bugfixes in launch files
+  * minor bugfixes in launch files
+  * generate new config files
+  * minor bugfixes in launch files
+  * generate new config files
+  * minor bugfixes in launch files
+  * generate new config files
+  * Contributors: David ter Kuile, saikishor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 03 May 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.8-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 23 Mar 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.7-1jammy) jammy; urgency=high
+
+  * Merge branch 'add_robotiq_epick_gripper' into 'erbium-devel'
+    Add robotiq-epick gripper to tiago dual
+    See merge request robots/tiago_dual_robot!51
+  * Remove open/close both buttons for epick + add cartesian impedance cotroller support for epick + add effort package
+  * Change controller and joint name and adapt the joystick and the motions for the epick gripper
+  * Add robotiq-epick config files
+  * Contributors: davidfernandez, thomaspeyrucain
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 18 Mar 2022 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.6-1jammy) jammy; urgency=high
+
+  * Merge branch 'reduced_wbc' into 'erbium-devel'
+    Add argument to set torso, left_arm, right_arm to no control
+    See merge request robots/tiago_dual_robot!50
+  * Add argument to set torso, left_arm, right_arm to no control
+  * Contributors: Adria Roig, narcismiguel
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 22 Dec 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.5-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 26 Nov 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.4-1jammy) jammy; urgency=high
+
+  * Merge branch 'fix-omnibase' into 'erbium-devel'
+    Added speed limits for the space velocity filter
+    See merge request robots/tiago_dual_robot!48
+  * Added speed limits for the space velocity filter
+  * Merge branch 'conditional_dependencies' into 'erbium-devel'
+    Conditional dependencies
+    See merge request robots/tiago_dual_robot!47
+  * added PAL_DISTRO conditioning for PAL dependencies
+  * change to package version 3
+  * Contributors: Sai Kishor Kothakota, antoniobrandi, saikishor, victor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 22 Nov 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.3-1jammy) jammy; urgency=high
+
+  * added cartesian_impedance_controller controller as dependency
+  * Contributors: saikishor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 10 Nov 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.2-1jammy) jammy; urgency=high
+
+  * Merge branch 'omni_base_fix' into 'erbium-devel'
+    reduced velocity in order to avoid a wheel blocking due to current limits
+    See merge request robots/tiago_dual_robot!46
+  * reduced velocity in order to avoid a wheel blocking due to current limits
+  * Contributors: antoniobrandi, saikishor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 10 Nov 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.1-1jammy) jammy; urgency=high
+
+  * Merge branch 'cartesian_impedance' into 'erbium-devel'
+    Cartesian impedance
+    See merge request robots/tiago_dual_robot!42
+  * added joint 5 motor torque constant and increased the gain
+  * added gain parameters
+  * minor fixes
+  * added the cartesian_impedance_controller to tiago_dual_controllers launch
+  * added files for the setup of the cartesian impedance controller
+  * Contributors: Sai Kishor Kothakota, saikishor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 09 Nov 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.3.0-1jammy) jammy; urgency=high
+
+  * Merge branch 'omni_base_robot' into 'erbium-devel'
+    Creating tiago dual with omni base robot
+    See merge request robots/tiago_dual_robot!44
+  * updated configuration for tiago with omni base
+  * bringup of the tiago dual with omni base
+  * Contributors: antoniobrandi, saikishor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 03 Nov 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.2.3-1jammy) jammy; urgency=high
+
+  * Merge branch 'kangaroo_wbc' into 'erbium-devel'
+    Add BS pararameters for local joint control
+    See merge request robots/tiago_dual_robot!43
+  * Add BS pararameters for local joint control
+  * Contributors: Adria Roig, victor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 31 Aug 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.2.2-1jammy) jammy; urgency=high
+
+  * Merge branch 'robotiq-impedance-issues' into 'erbium-devel'
+    fix: missing chain definition for robotiq gripper
+    See merge request robots/tiago_dual_robot!41
+  * refact: unify condition
+  * fix: missing chain definition for robotiq gripper
+  * Contributors: daniellopez, saikishor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 06 Aug 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.2.1-1jammy) jammy; urgency=high
+
+  * Merge branch 'impedance_controllers' into 'erbium-devel'
+    Impedance controllers
+    See merge request robots/tiago_dual_robot!37
+  * fix the model chains naming
+  * fix: endless loop in joint 6
+  * added the missing motor_torque_constant for arm_1 joints
+  * Fix the actuator names in the config files
+  * added joint_impedance_trajectory_controller dependency
+  * added impedance controllers launch and only loading of controllers at startup
+  * added impedance trajectory controllers configuration file
+  * Contributors: Sai Kishor Kothakota, daniellopez, victor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 01 Jun 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.2.0-1jammy) jammy; urgency=high
+
+  * Merge branch 'robotiq_gripper' into 'erbium-devel'
+    Robotiq gripper
+    See merge request robots/tiago_dual_robot!39
+  * add the robotiq grippers to the tests and added dependencies
+  * generate gravity compensation configuration
+  * load the joint trajectory controller for robotiq grippers
+  * added joint trajectory controller configurations for robotiq 2F-85 and robotiq-140
+  * remove redundant regen_em_file script
+  * Contributors: Sai Kishor Kothakota, saikishor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 06 May 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.37-1jammy) jammy; urgency=high
+
+  * Merge branch 'cutom-end-effector' into 'erbium-devel'
+    Cutom end effector
+    See merge request robots/tiago_dual_robot!38
+  * chore: delete spaces
+  * chore: adapt em file for custom
+  * chore: add combinations for custom
+  * feat: create regen_em_file
+  * Contributors: daniellopez, davidfernandez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 29 Mar 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.36-1jammy) jammy; urgency=high
+
+  * Merge branch 'missing_safety_files' into 'erbium-devel'
+    added missing safety files for the wrist and torso joints
+    See merge request robots/tiago_dual_robot!36
+  * Merge branch 'gravityfix' into 'missing_safety_files'
+    Add gravity mode for new wrist model on tiagodual
+    See merge request robots/tiago_dual_robot!35
+  * fix left/right wrist
+  * Add gravity mode for new wrist model on tiagodual
+  * added missing safety files for the wrist and torso joints
+  * Contributors: Irina Cocolos, Sai Kishor Kothakota, victor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 12 Jan 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.35-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 12 Jan 2021 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.34-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 25 Nov 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.33-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 21 Oct 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.32-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 08 Sep 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.31-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 03 Aug 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.30-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 30 Jul 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.29-1jammy) jammy; urgency=high
+
+  * Merge branch 'safety_parameters' into 'erbium-devel'
+    Update default_safety_parameters.yaml with new changes in the safety of local joint control
+    See merge request robots/tiago_dual_robot!31
+  * Update default_safety_parameters.yaml with new changes in the safety of local joint control
+  * Contributors: saikishor, victor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 27 Jul 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.28-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 10 Jul 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.27-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 01 Jul 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.26-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 19 Jun 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.25-1jammy) jammy; urgency=high
+
+  * Merge branch 'fix-dual-ft' into 'erbium-devel'
+    Fix dual ft
+    See merge request robots/tiago_dual_robot!27
+  * fix dual stuff
+  * fix arguments for dual related to ft left and right
+  * Contributors: daniellopez, victor
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Sat, 06 Jun 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.24-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 02 Jun 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.23-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 28 May 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.22-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 27 May 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.21-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 12 May 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.20-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 06 May 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.19-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 21 Apr 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.18-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 20 Apr 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.17-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 20 Apr 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.16-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 16 Apr 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.15-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 08 Apr 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.14-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 25 Mar 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.13-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 23 Mar 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.12-1jammy) jammy; urgency=high
+
+  * Merge branch 'specifics_file' into 'erbium-devel'
+    added missing actuator specifics file
+    See merge request robots/tiago_dual_robot!14
+  * added missing actuator specifics file
+  * Contributors: Sai Kishor Kothakota, Victor Lopez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 28 Jan 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.11-1jammy) jammy; urgency=high
+
+  * Added wbc_controllers launch file
+  * Contributors: Jordan Palacios
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 08 Jan 2020 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.10-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 06 Nov 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.9-1jammy) jammy; urgency=high
+
+  * Merge branch 'wbc' into 'erbium-devel'
+    Add local joint control launch file for WBC
+    See merge request robots/tiago_dual_robot!11
+  * Add local joint control launch file for WBC
+  * Contributors: Adria Roig, Victor Lopez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 03 Oct 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.8-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 02 Oct 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.7-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 27 Sep 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.6-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 26 Sep 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.5-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 05 Sep 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.4-1jammy) jammy; urgency=high
+
+  * Merge branch 'torso_controller_tol' into 'erbium-devel'
+    Fix bug in torso controller tolerances
+    See merge request robots/tiago_dual_robot!5
+  * Fix bug in torso controller tolerances
+  * Contributors: Adria Roig, Victor Lopez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Fri, 07 Jun 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.3-1jammy) jammy; urgency=high
+
+  * Fix gravity compensation with 2 arms
+  * Merge branch 'arm-update' into 'erbium-devel'
+    Arm update
+    See merge request robots/tiago_dual_robot!4
+  * Fix gravity compensation reduction ratios
+  * Contributors: Victor Lopez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Wed, 22 May 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.2-1jammy) jammy; urgency=high
+
+
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Thu, 02 May 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.1-1jammy) jammy; urgency=high
+
+  * Use tiago dual moveit group
+  * Contributors: Victor Lopez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Tue, 16 Apr 2019 00:00:00 -0000
+
+ros-humble-tiago-dual-controller-configuration (0.1.0-1jammy) jammy; urgency=high
+
+  * Fix package versions
+  * Merge branch 'tiago-dual' into 'master'
+    Tiago dual
+    See merge request robots/tiago_dual_robot!1
+  * Add missing tiago dependencies
+  * Continue creation of tiago_dual_robot
+  * First functional version
+  * Contributors: Victor Lopez
+
+ -- "Jordan Palacios" <jordan.palacios@pal-robotics.com>  Mon, 15 Apr 2019 00:00:00 -0000
+
+
